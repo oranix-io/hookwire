@@ -12,17 +12,17 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@hono/zod-openapi": "^1.6.2",
+    "@hono/zod-openapi": "^1.6.4",
     "@hookwire/server": "0.1.0",
     "@hookwire/types": "0.1.0",
-    "@scalar/hono-api-reference": "^0.12.0",
-    "hono": "^4.13.5",
+    "@scalar/hono-api-reference": "^0.12.33",
+    "hono": "^5.0.3",
     "zod": "^4.5.4"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20260904.1",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.0",
-    "wrangler": "^4.129.0"
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.0"
   }
 }
